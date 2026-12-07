@@ -15,6 +15,10 @@ build/
 .env
 .env.*
 !.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
 
 # Tooling caches
 .pytest_cache/
@@ -25,3 +29,4 @@ build/
 # OS / IDE
 .DS_Store
 Thumbs.db
+.vscode/
